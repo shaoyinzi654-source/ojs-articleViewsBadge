@@ -1,0 +1,14 @@
+/* ojs-plugin-suite: articleViewsBadge */
+.otk-views-badge {
+    display: inline-flex;
+    gap: 12px;
+    align-items: center;
+    padding: 6px 14px;
+    margin: 6px 8px 6px 0;
+    background: #f7f9fa;
+    border: 1px solid #e0e3e7;
+    border-radius: 16px;
+    font-size: 13px;
+    color: #444;
+}
+.otk-views-badge b { color: #14508c; }
